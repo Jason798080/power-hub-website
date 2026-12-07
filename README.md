@@ -1,31 +1,36 @@
-# Power Hub Website V4
+# Power Hub Website V5 Official Release
 
-正式公開前的候選版。私有儲存庫：https://github.com/Jason798080/power-hub-website 。網站尚未公開，GitHub Pages 未啟用。
+Power Hub 官方靜態網站，HTML5／CSS3／原生 JavaScript。開發者：廖軒豪 Jason Liao。技術支援及隱私權聯絡：jason798080@gmail.com。
 
-## 已確認的資料管理政策
+## 正式網址與頁面
 
-- 場館車位、連線及使用紀錄：由各場館依其資料管理政策決定保存及刪除方式；由場館管理員（PC 管理者／教練）受理查詢及刪除申請，開發者提供技術協助。PC V54 沒有統一歷史 Session 自動清除期限，不承諾固定天數或自動刪除。
-- 一般支援郵件：案件結案後保留 90 天，再由開發者人工刪除。
-- 含個資附件及診斷影像：案件結案後 30 天內由開發者人工刪除；不適用一般郵件的較長保留期限。
-- Coach Board 授權驗證：由開發者廖軒豪 Jason Liao 個人管理，使用 Google 試算表與 Apps Script。授權紀錄於授權到期後保留一年，再由開發者人工刪除，查詢與刪除申請也由開發者受理。與手機即時影像傳輸分開處理。
-- 政策生效日期：採網站實際正式公開當天，目前尚未填入。
+- 首頁：https://jason798080.github.io/power-hub-website/
+- 隱私權政策：https://jason798080.github.io/power-hub-website/privacy.html
+- 技術支援：https://jason798080.github.io/power-hub-website/support.html
+- 英文版：en/index.html、en/privacy.html、en/support.html。
 
-以上已同步至中英文隱私政策與技術支援 FAQ。此次確認的是人工管理政策，不代表替既有 iOS／PC 程式新增自動刪除功能。沒有修改產品程式。
+既有 index.html、privacy.html、support.html 與 en/ 下的檔案路徑均保留；首頁 canonical 使用根網址及 en/。網站由 GitHub Pages 提供 HTTPS 託管。每頁均可獨立開啟，使用相對路徑載入網站資源。
 
-## 本機預覽與後續版本
+## V5 內容
 
-使用瀏覽器開啟 index.html，或執行同層交付的 PowerHub_Website_V4_Tools/啟動本機預覽_V4.cmd（需 Python）。也可在網站資料夾執行 `python -m http.server 8766 --bind 127.0.0.1`，開啟 http://127.0.0.1:8766/；結束時按 Ctrl+C。
+移除審閱標示；隱私政策生效日期為 2026 年 12 月 7 日。完整揭露場館管理政策、支援郵件結案後 90 天、含個資附件及診斷影像結案後 30 天內人工刪除，以及授權到期後一年人工刪除授權紀錄。GitHub Pages 訪客資訊依目前正式託管狀態說明。
 
-保留 V1、V2、V3。後續修正請另存 V5，並更新對應工具路徑，避免覆寫舊版本。工具與審閱報告在網站資料夾之外，不上傳至公開網站。
+首頁與支援頁簡化授權說明，保留須搭配已完成設定且可用的 Windows Coach Board 接收端之條件。免費下載僅指 Power Hub 手機端。隱私政策保留 Google Sheets／Apps Script 授權服務及必要資料處理揭露。
 
-## 正式公開
+首頁產品截圖區暫不輸出，取得正式素材後再加入。App Store 維持即將推出，沒有可點擊下載連結。
 
-本版維持審閱提示、noindex 及 robots Disallow。這些索引設定不是存取控制，儲存庫目前仍為 Private。
+## 本機預覽
 
-使用者確認本版政策與公開內容後，依實際公開日填入生效日期，移除審閱提示、更新託管資訊與索引設定。核對正式 sitemap、canonical、hreflang 及 Open Graph，才進行 GitHub Pages 與 HTTPS 公開部署。只有實際部署且完成未登入存取驗證後，才提供可用的 App Store Connect 網址。
+以瀏覽器開啟 index.html；或在網站資料夾執行 `python -m http.server 8766 --bind 127.0.0.1`，開啟 http://127.0.0.1:8766/，結束時按 Ctrl+C。同層另交付 PowerHub_Website_V5_Tools/啟動本機預覽_V5.cmd，可自動選取可用本機連接埠並開啟瀏覽器。
 
-預定 Pages 基底為 https://jason798080.github.io/power-hub-website/ ，目前沒有已發佈網站。啟用路徑為 GitHub Repository → Settings → Pages → Deploy from a branch → main → /(root)，以帳號與當時介面可用選項為準。此儲存庫只放網站候選檔案，不放產品原始碼、憑證、診斷檔或內部文件。
+主要內容、語言切換、導覽與 FAQ 不依賴 JavaScript。沒有會員、後端、資料庫、分析工具、追蹤 Cookie、CDN 或聯絡表單。favicon、App Icon 與 SVG 皆由本站提供。
 
-正式 App Store 下載連結待上架後才加入。V75 的 SDK／Archive 驗證與商店隱私申報仍屬產品上架工作，網站不能代替這些驗證。
+## 發佈與維護
 
-參考：[GitHub Pages 建站](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)、[HTTPS 設定](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https)。
+V5 已由使用者確認提交部署。僅更新既有 Jason798080/power-hub-website 的網站檔案，不變更儲存庫、GitHub Pages 位址或既有頁面路徑。正式網站的實際版本與部署狀態，以 main 提交及 GitHub Pages 部署紀錄為準。
+
+robots.txt 允許索引並指向正式 sitemap；六頁有 canonical、hreflang、Open Graph 與正確 HTTPS 基底。發布後以未登入視窗驗證六頁、圖片、樣式、FAQ、語言切換與 mailto，並確認 GitHub Pages 部署完成。
+
+V1 至 V4 保留；後續修正另存 V6，並調整對應維護工具路徑。網站儲存庫不放入維護工具、檢查報告、iOS／Windows 產品原始碼、憑證、Token、授權密鑰或診斷檔。產品程式不在本專案修改範圍。
+
+參考：[GitHub Pages 資料處理](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)、[GitHub 隱私聲明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)。
